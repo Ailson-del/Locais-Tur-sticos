@@ -7,16 +7,16 @@
 
 body {
     line-height: 1.6;
-    color: #333;
-    background-color: #f4f4f4;
+    color: #000000;
+    background-color: #DBE8EB;
 }
 
 header{
-    background: url(assets/overhead.jpeg) no-repeat;
+    background: url(assets/overhead.jpeg);
     background-size: cover;
     background-position: center;
-    height: 70vh;
-    color: #fff;
+    height: 90vh;
+    color: #ffffff;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -26,7 +26,7 @@ header{
 }
 
 header h1 {
-    font-size: 3rem;
+    font-size: 4rem;
     margin-bottom: 1rem;
 }
 
@@ -36,7 +36,7 @@ header p{
 }
 
 nav{
-    background-color: #0a6cf1;
+    background-color: #0C5E70;
     padding: 1rem;
 }
 
@@ -48,7 +48,7 @@ nav ul{
 }
 
 nav a{
-    color: #fff;
+    color: #DBE8EB;
     text-decoration: none;
     font-weight: bold;
 }
@@ -70,7 +70,7 @@ section{
 section h2{
     text-align: center;
     margin-bottom: 2rem;
-    color: #0a6cf1;
+    color: #0C5E70;
 }
 
 section p{
@@ -84,7 +84,7 @@ section p{
 }
 
 .card{
-    background-color: #fff;
+    background-color: #DBE8EB;
     border-radius: 8px;
     overflow: hidden;
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
@@ -110,7 +110,7 @@ section p{
 }
 
 .sobre {
-    background-color: #fff;
+    background-color: #DBE8EB;
     padding: 2rem;
     border-radius: 8px;
     box-shadow: 0 4px 10px rega(0,0,0,0.1);
@@ -123,8 +123,8 @@ section p{
 }
 
 footer{
-    background-color: #0a6cf1;
-    color: #fff;
+    background-color: #0C5E70;
+    color: #DBE8EB;
     text-align: center;
     padding: 1.5rem;
     margin-top: 3rem;
