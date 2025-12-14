@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+header{
+    background:  url(assets/overhead.jpeg);
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+}
+
+header h1 {
+    font-size: 3ren;
+    margin-bottom: 1rem;
+}
+
+header p{
+    font-size: 1.2rem;
+    max-width: 600px;
+}
